@@ -1,0 +1,13 @@
+{
+ "_aiuto": "Modifica questo file dal sito GitHub (matita in alto a destra). Per aggiungere un titolo copia una riga della lista 'titoli' e cambia ticker e nome (ticker come su Yahoo Finance: AAPL, ENI.MI, CSSPX.MI...). soglia_drawdown_pct = ritracciamento dal massimo a 52 settimane oltre il quale scatta l'avviso (es. -10 oppure \"-15%\"). Se la ometti vale il valore di soglia_drawdown_default_pct.",
+ "soglia_drawdown_default_pct": -10,
+ "soglia_movimento_settimanale_pct": 7,
+ "titoli": [
+  {"ticker": "AAPL", "nome": "Apple", "soglia_drawdown_pct": -10},
+  {"ticker": "NVDA", "nome": "NVIDIA", "soglia_drawdown_pct": -15},
+  {"ticker": "JPM", "nome": "JPMorgan Chase", "soglia_drawdown_pct": -10},
+  {"ticker": "MSFT", "nome": "Microsoft", "soglia_drawdown_pct": -10},
+  {"ticker": "ENI.MI", "nome": "ENI", "soglia_drawdown_pct": -10},
+  {"ticker": "CSSPX.MI", "nome": "iShares Core S&P 500 UCITS ETF (Borsa Italiana)", "soglia_drawdown_pct": -10}
+ ]
+}
