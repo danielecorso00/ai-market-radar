@@ -7,7 +7,12 @@
   {"ticker": "NVDA", "nome": "NVIDIA", "soglia_drawdown_pct": -15},
   {"ticker": "JPM", "nome": "JPMorgan Chase", "soglia_drawdown_pct": -10},
   {"ticker": "MSFT", "nome": "Microsoft", "soglia_drawdown_pct": -10},
+  {"ticker": "GOOGL", "nome": "Alphabet (Google)", "soglia_drawdown_pct": -10},
+  {"ticker": "AMZN", "nome": "Amazon", "soglia_drawdown_pct": -10},
+  {"ticker": "LDO.MI", "nome": "Leonardo", "soglia_drawdown_pct": -10},
+  {"ticker": "ENEL.MI", "nome": "Enel", "soglia_drawdown_pct": -10},
   {"ticker": "ENI.MI", "nome": "ENI", "soglia_drawdown_pct": -10},
-  {"ticker": "CSSPX.MI", "nome": "iShares Core S&P 500 UCITS ETF (Borsa Italiana)", "soglia_drawdown_pct": -10}
+  {"ticker": "CSSPX.MI", "nome": "iShares Core S&P 500 UCITS ETF (Borsa Italiana)", "soglia_drawdown_pct": -10},
+  {"ticker": "ETH-USD", "nome": "Ethereum", "soglia_drawdown_pct": -15}
  ]
 }
